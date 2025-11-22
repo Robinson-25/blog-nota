@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <header
+      class="flex items-center justify-between px-4 h-[80px] md:h-[90px] shadow-xl sticky top-0 bg-zinc-100 z-[1]"
+    >
+      <div class="flex items-center gap-3">
+        <div class="relative">
+          <div
+            class="w-4 h-4 absolute -top-1 -right-1 bg-gradient-to-r from-orange-400 to-pink-400 rounded-full animate-pulse"
+          ></div>
+          <div
+            class="w-10 h-10 rounded-xl bg-gradient-to-r from-violet-600 via-purple-600 to-fuchsia-600 flex items-center justify-center"
+          >
+            <p class="text-zinc-100 font-bold text-lg">T</p>
+          </div>
+        </div>
+        <div>
+          <p class="text-xl font-bold">TechBlog</p>
+          <p class="text-zinc-600 text-sm">Innovación Digital</p>
+        </div>
+      </div>
+
+      <nav class="hidden lg:flex">
+        <ul class="flex items-center gap-8">
+          <li>
+            <a href="" class="text-zinc-700 text-base font-medium">Inicio</a>
+          </li>
+          <li>
+            <a href="" class="text-zinc-700 text-base font-medium">Artículos</a>
+          </li>
+          <li>
+            <a href="" class="text-zinc-700 text-base font-medium"
+              >Categorías</a
+            >
+          </li>
+          <li>
+            <a href="" class="text-zinc-700 text-base font-medium">Nosotros</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="flex items-center gap-6">
+        <button
+          class="h-10 hidden sm:flex flex items-center justify-center bg-gradient-to-r from-violet-600 via-purple-600 to-fuchsia-600 px-6 rounded-full text-zinc-100 text-sm font-medium"
+        >
+          Newsletter Gratuito
+        </button>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-menu-icon lucide-menu"
+        >
+          <path d="M4 12h16" />
+          <path d="M4 18h16" />
+          <path d="M4 6h16" />
+        </svg>
+      </div>
+    </header>
+
+    <!-- Bienvenida o presentación -->
+    <section
+      class="py-10 px-4 sm:px-6 md:px-10 lg:px-12 sm:py-14 md:py-20 lg:24"
+    >
+      <div
+        class="flex items-center gap-2 shadow-xl w-fit h-9 flex items-center justify-center px-4 rounded-full mx-auto"
+      >
+        <div class="w-2 h-2 rounded-full bg-green-600 animate-pulse"></div>
+        <p class="text-sm font-medium text-zinc-700">Actualizado diariamente</p>
+      </div>
+
+      <div class="mt-10 flex flex-col gap-4">
+        <h1
+          class="text-4xl sm:text-5xl leading-[44px] font-bold text-center text-zinc-800 sm:leading-[56px]"
+        >
+          El Futuro de la <br />
+          <span
+            class="bg-gradient-to-r from-violet-600 via-purple-600 to-fuchsia-600 text-transparent bg-clip-text"
+            >Tecnología</span
+          >
+          <br />
+          <span class="text-zinc-600 font-medium text-3xl">Está Aquí</span>
+        </h1>
+        <p
+          class="text-center text-lg sm:text-xl lg:text-2xl lg:leading-9 text-zinc-600 max-w-[800px] mx-auto"
+        >
+          Descubre las últimas tendencias, innovaciones revolucionarias y
+          análisis profundos del mundo tecnológico. Mantente al día con
+          contenido de calidad premium y perspectivas únicas de expertos de la
+          industria.
+        </p>
+
+        <div class="flex flex-col sm:flex-row sm:justify-center gap-3 mt-8">
+          <a
+            href=""
+            class="h-14 bg-gradient-to-r from-violet-600 to-fuchsia-600 rounded-full flex items-center justify-center text-zinc-100 font-medium text-lg px-8"
+            >Explorar Artículos</a
+          >
+          <a
+            href=""
+            class="h-14 bg-zinc-100 rounded-full flex items-center justify-center text-zinc-700 border-2 border-zinc-300 font-medium text-lg px-8"
+            >Ver Newsletter</a
+          >
+        </div>
+      </div>
+
+      <!-- Contenedor de las estadísticas -->
+      <div
+        class="grid grid-cols-2 md:grid-cols-4 gap-8 mt-12 w-full max-w-[800px] mx-auto"
+      >
+        <div class="flex flex-col gap-1">
+          <p
+            class="text-violet-600 font-bold text-xl sm:text-2xl lg:text-3xl text-center"
+          >
+            1M+
+          </p>
+          <p class="text-zinc-600 font-medium text-sm lg:text-base text-center">
+            Lectores Mensuales
+          </p>
+        </div>
+        <div class="flex flex-col gap-1">
+          <p
+            class="text-violet-600 font-bold text-xl sm:text-2xl lg:text-3xl text-center"
+          >
+            500+
+          </p>
+          <p class="text-zinc-600 font-medium text-sm lg:text-base text-center">
+            Artículos Publicados
+          </p>
+        </div>
+        <div class="flex flex-col gap-1">
+          <p
+            class="text-violet-600 font-bold text-xl sm:text-2xl lg:text-3xl text-center"
+          >
+            50K+
+          </p>
+          <p class="text-zinc-600 font-medium text-sm lg:text-base text-center">
+            Suscriptores
+          </p>
+        </div>
+        <div class="flex flex-col gap-1">
+          <p
+            class="text-violet-600 font-bold text-xl sm:text-2xl lg:text-3xl text-center"
+          >
+            4.9★
+          </p>
+          <p class="text-zinc-600 font-medium text-sm lg:text-base text-center">
+            Valoración
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de categorías del blog -->
+    <section
+      class="py-10 px-4 sm:px-6 md:px-10 lg:px-12 sm:py-14 md:py-20 lg:24"
+    >
+      <div class="flex flex-col gap-3">
+        <h2 class="text-center text-3xl lg:text-4xl font-bold">
+          Explora por categorías
+        </h2>
+        <p class="text-zinc-600 text-center text-lg lg:text-xl">
+          Encuentra exactamente lo que buscas en nuestras categorías
+          especializadas
+        </p>
+      </div>
+
+      <!-- Contenedor de las categorías -->
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 mt-12">
+        <!-- Categoría 01 -->
+        <div
+          class="bg-gradient-to-r from-violet-500 to-purple-600 rounded-xl px-6 py-8 flex flex-col gap-1 items-center"
+        >
+          <p class="text-3xl">🤖</p>
+          <p class="text-lg font-bold text-zinc-100">IA & ML</p>
+          <p class="text-zinc-300 text-sm text-center">120+ artículos</p>
+        </div>
+
+        <!-- Categoría 02 -->
+        <div
+          class="bg-gradient-to-r from-emerald-500 to-teal-600 rounded-xl px-6 py-8 flex flex-col gap-1 items-center"
+        >
+          <p class="text-3xl">💻</p>
+          <p class="text-lg font-bold text-zinc-100">Desarrollo</p>
+          <p class="text-zinc-300 text-sm text-center">85+ artículos</p>
+        </div>
+
+        <!-- Categoría 03 -->
+        <div
+          class="bg-gradient-to-r from-red-500 to-pink-600 rounded-xl px-6 py-8 flex flex-col gap-1 items-center"
+        >
+          <p class="text-3xl">🔒</p>
+          <p class="text-lg font-bold text-zinc-100">Seguridad</p>
+          <p class="text-zinc-300 text-sm text-center">65+ artículos</p>
+        </div>
+
+        <!-- Categoría 04 -->
+        <div
+          class="bg-gradient-to-r from-violet-500 to-purple-600 rounded-xl px-6 py-8 flex flex-col gap-1 items-center"
+        >
+          <p class="text-3xl">⛓️</p>
+          <p class="text-lg font-bold text-zinc-100">Blockchain</p>
+          <p class="text-zinc-300 text-sm text-center">45+ artículos</p>
+        </div>
+
+        <!-- Categoría 05 -->
+        <div
+          class="bg-gradient-to-r from-violet-500 to-purple-600 rounded-xl px-6 py-8 flex flex-col gap-1 items-center"
+        >
+          <p class="text-3xl">🚀</p>
+          <p class="text-lg font-bold text-zinc-100">Startups</p>
+          <p class="text-zinc-300 text-sm text-center">90+ artículos</p>
+        </div>
+
+        <!-- Categoría 06 -->
+        <div
+          class="bg-gradient-to-r from-violet-500 to-purple-600 rounded-xl px-6 py-8 flex flex-col gap-1 items-center"
+        >
+          <p class="text-3xl">📱</p>
+          <p class="text-lg font-bold text-zinc-100">Gadgets</p>
+          <p class="text-zinc-300 text-sm text-center">75+ artículos</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de artículos destacados -->
+    <section
+      class="py-10 px-4 sm:px-6 md:px-10 lg:px-12 sm:py-14 md:py-20 lg:24"
+    >
+      <div class="flex flex-col gap-3">
+        <h2 class="text-center text-3xl lg:text-4xl font-bold">
+          Artículos Destacados
+        </h2>
+        <p class="text-zinc-600 text-center text-lg lg:text-xl">
+          Los temas más relevantes y actuales del mundo tecnológico, analizados
+          por nuestros expertos
+        </p>
+      </div>
+
+      <!-- Contenedor de los blogposts -->
+      <div class="flex flex-col gap-10 mt-12">
+        <!-- Blogpost 01 -->
+        <div class="rounded-3xl shadow-xl lg:grid lg:grid-cols-2">
+          <div
+            class="bg-gradient-to-r from-violet-600 via-purple-600 to-fuchsia-600 rounded-t-[inherit] h-[250px] relative lg:h-full lg:rounded-l-[inherit] lg:rounded-r-none"
+          >
+            <div
+              class="bg-zinc-100/30 absolute top-5 left-5 rounded-full w-fit px-3 py-1"
+            >
+              <p class="text-sm font-medium text-zinc-100">🔥 Trending</p>
+            </div>
+            <div
+              class="bg-zinc-100/30 absolute bottom-5 left-5 rounded-full w-fit px-3 py-1"
+            >
+              <p class="text-sm font-medium text-zinc-100">
+                Inteligencia Artificial
+              </p>
+            </div>
+          </div>
+
+          <div class="px-8 py-8 flex flex-col gap-4 lg:gap-6">
+            <p class="text-2xl lg:text-3xl font-bold">
+              ChatGPT-5: La Revolución de la IA que Cambiará Todo en 2025
+            </p>
+            <p class="text-lg text-zinc-600">
+              Análisis exclusivo de las nuevas capacidades de GPT-5, su impacto
+              en diferentes industrias y cómo prepararse para la próxima era de
+              la inteligencia artificial. Incluye entrevistas con expertos de
+              OpenAI.
+            </p>
+
+            <div class="flex justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <div
+                  class="w-10 h-10 rounded-xl bg-gradient-to-r from-violet-600 via-purple-600 to-fuchsia-600 flex items-center justify-center"
+                >
+                  <p class="text-zinc-100 font-bold">MA</p>
+                </div>
+                <div class="">
+                  <p class="font-medium">María Álvarez</p>
+                  <p class="text-zinc-600 text-sm">Editora Senior de IA</p>
+                </div>
+              </div>
+
+              <div>
+                <p class="text-zinc-600 text-sm">16 de Enero, 2025</p>
+                <p class="text-sm text-purple-600 font-medium">
+                  12 min lectura
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <a
+                href=""
+                class="h-14 bg-gradient-to-r from-violet-600 to-fuchsia-600 px-5 text-center rounded-full flex items-center justify-center text-zinc-100 font-medium text-base lg:w-fit"
+                >Leer Artículo Completo</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 md:gap-8 lg:grid-cols-3">
+          <!-- Blogpost 02 -->
+          <div class="rounded-3xl shadow-xl">
+            <div
+              class="bg-gradient-to-r from-emerald-600 to-teal-600 rounded-t-[inherit] h-[250px] relative"
+            >
+              <div
+                class="bg-zinc-100/30 absolute bottom-5 left-5 rounded-full w-fit px-3 py-1"
+              >
+                <p class="text-sm font-medium text-zinc-100">Desarrollo Web</p>
+              </div>
+            </div>
+
+            <div class="px-8 py-8 flex flex-col gap-4">
+              <p class="text-xl font-bold">
+                Next.js 15: Guía Completa de las Nuevas Características
+              </p>
+              <p class="text-lg text-zinc-600">
+                Exploramos todas las nuevas funcionalidades de Next.js 15 y cómo
+                pueden revolucionar tus proyectos web.
+              </p>
+
+              <div class="flex justify-between gap-4">
+                <div class="flex items-center gap-3">
+                  <div
+                    class="w-10 h-10 rounded-xl bg-zinc-300 flex items-center justify-center"
+                  >
+                    <p class="text-zinc-800 font-normal text-xs">CR</p>
+                  </div>
+                  <div class="">
+                    <p class="font-medium">Carlos Ruíz</p>
+                  </div>
+                </div>
+
+                <div>
+                  <p class="text-zinc-600 text-sm">14 de Enero, 2025</p>
+                  <p class="text-sm text-purple-600 font-medium">
+                    8 min lectura
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Blogpost 03 -->
+          <div class="rounded-3xl shadow-xl">
+            <div
+              class="bg-gradient-to-r from-red-600/95 to-pink-600 rounded-t-[inherit] h-[250px] relative"
+            >
+              <div
+                class="bg-zinc-100/30 absolute bottom-5 left-5 rounded-full w-fit px-3 py-1"
+              >
+                <p class="text-sm font-medium text-zinc-100">Ciberseguridad</p>
+              </div>
+            </div>
+
+            <div class="px-8 py-8 flex flex-col gap-4">
+              <p class="text-xl font-bold">
+                Ciberseguridad en 2025: Amenazas y Defensas
+              </p>
+              <p class="text-lg text-zinc-600">
+                Las nuevas amenazas cibernéticas y las estrategias más efectivas
+                para proteger tu empresa en el nuevo año.
+              </p>
+
+              <div class="flex justify-between gap-4">
+                <div class="flex items-center gap-3">
+                  <div
+                    class="w-10 h-10 rounded-xl bg-zinc-300 flex items-center justify-center"
+                  >
+                    <p class="text-zinc-800 font-normal text-xs">AG</p>
+                  </div>
+                  <div class="">
+                    <p class="font-medium">Ana García</p>
+                  </div>
+                </div>
+
+                <div>
+                  <p class="text-zinc-600 text-sm">12 de Enero, 2025</p>
+                  <p class="text-sm text-purple-600 font-medium">
+                    10 min lectura
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Blogpost 04 -->
+          <div class="rounded-3xl shadow-xl">
+            <div
+              class="bg-gradient-to-r from-blue-600 to-cyan-600 rounded-t-[inherit] h-[250px] relative"
+            >
+              <div
+                class="bg-zinc-100/30 absolute bottom-5 left-5 rounded-full w-fit px-3 py-1"
+              >
+                <p class="text-sm font-medium text-zinc-100">Startups</p>
+              </div>
+            </div>
+
+            <div class="px-8 py-8 flex flex-col gap-4">
+              <p class="text-xl font-bold">
+                El Auge de las Startups de IA en Latinoamérica
+              </p>
+              <p class="text-lg text-zinc-600">
+                Cómo las startups latinoamericanas están liderando la innovación
+                en inteligencia artificial.
+              </p>
+
+              <div class="flex justify-between gap-4">
+                <div class="flex items-center gap-3">
+                  <div
+                    class="w-10 h-10 rounded-xl bg-zinc-300 flex items-center justify-center"
+                  >
+                    <p class="text-zinc-800 font-normal text-xs">DL</p>
+                  </div>
+                  <div class="">
+                    <p class="font-medium">Diego López</p>
+                  </div>
+                </div>
+
+                <div>
+                  <p class="text-zinc-600 text-sm">10 de Enero, 2025</p>
+                  <p class="text-sm text-purple-600 font-medium">
+                    6 min lectura
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Blogpost 05 -->
+          <div class="rounded-3xl shadow-xl">
+            <div
+              class="bg-gradient-to-r from-orange-500 to-amber-600 rounded-t-[inherit] h-[250px] relative"
+            >
+              <div
+                class="bg-zinc-100/30 absolute bottom-5 left-5 rounded-full w-fit px-3 py-1"
+              >
+                <p class="text-sm font-medium text-zinc-100">Blockchain</p>
+              </div>
+            </div>
+
+            <div class="px-8 py-8 flex flex-col gap-4">
+              <p class="text-xl font-bold">
+                Blockchain Más Allá de las Criptomonedas
+              </p>
+              <p class="text-lg text-zinc-600">
+                Casos de uso reales de blockchain que están transformando
+                industrias tradicionales.
+              </p>
+
+              <div class="flex justify-between gap-4">
+                <div class="flex items-center gap-3">
+                  <div
+                    class="w-10 h-10 rounded-xl bg-zinc-300 flex items-center justify-center"
+                  >
+                    <p class="text-zinc-800 font-normal text-xs">LM</p>
+                  </div>
+                  <div class="">
+                    <p class="font-medium">Laura Martín</p>
+                  </div>
+                </div>
+
+                <div>
+                  <p class="text-zinc-600 text-sm">8 de Enero, 2025</p>
+                  <p class="text-sm text-purple-600 font-medium">
+                    9 min lectura
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Blogpost 06 -->
+          <div class="rounded-3xl shadow-xl">
+            <div
+              class="bg-gradient-to-r from-indigo-600 to-purple-600 rounded-t-[inherit] h-[250px] relative"
+            >
+              <div
+                class="bg-zinc-100/30 absolute bottom-5 left-5 rounded-full w-fit px-3 py-1"
+              >
+                <p class="text-sm font-medium text-zinc-100">Gadgets</p>
+              </div>
+            </div>
+
+            <div class="px-8 py-8 flex flex-col gap-4">
+              <p class="text-xl font-bold">
+                Los Gadgets Más Innovadores del CES 2025
+              </p>
+              <p class="text-lg text-zinc-600">
+                Resumen completo de los dispositivos más impresionantes
+                presentados en el CES de este año.
+              </p>
+
+              <div class="flex justify-between gap-4">
+                <div class="flex items-center gap-3">
+                  <div
+                    class="w-10 h-10 rounded-xl bg-zinc-300 flex items-center justify-center"
+                  >
+                    <p class="text-zinc-800 font-normal text-xs">RS</p>
+                  </div>
+                  <div class="">
+                    <p class="font-medium">Roberto Silva</p>
+                  </div>
+                </div>
+
+                <div>
+                  <p class="text-zinc-600 text-sm">6 de Enero, 2025</p>
+                  <p class="text-sm text-purple-600 font-medium">
+                    7 min lectura
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Blogpost 07 -->
+          <div class="rounded-3xl shadow-xl">
+            <div
+              class="bg-gradient-to-r from-violet-700 via-purple-700 to-fuchsia-700 rounded-t-[inherit] h-[250px] relative"
+            >
+              <div
+                class="bg-zinc-100/30 absolute bottom-5 left-5 rounded-full w-fit px-3 py-1"
+              >
+                <p class="text-sm font-medium text-zinc-100">Desarrollo</p>
+              </div>
+            </div>
+
+            <div class="px-8 py-8 flex flex-col gap-4">
+              <p class="text-xl font-bold">
+                Desarrollo Low-Code: ¿El Futuro de la Programación?
+              </p>
+              <p class="text-lg text-zinc-600">
+                Analizamos si las plataformas low-code realmente pueden
+                reemplazar el desarrollo tradicional.
+              </p>
+
+              <div class="flex justify-between gap-4">
+                <div class="flex items-center gap-3">
+                  <div
+                    class="w-10 h-10 rounded-xl bg-zinc-300 flex items-center justify-center"
+                  >
+                    <p class="text-zinc-800 font-normal text-xs">PV</p>
+                  </div>
+                  <div class="">
+                    <p class="font-medium">Patricia Vega</p>
+                  </div>
+                </div>
+
+                <div>
+                  <p class="text-zinc-600 text-sm">4 de Enero, 2025</p>
+                  <p class="text-sm text-purple-600 font-medium">
+                    11 min lectura
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-12">
+        <a
+          href=""
+          class="h-16 bg-gradient-to-r from-violet-600 to-fuchsia-600 rounded-full flex items-center justify-center text-zinc-100 font-medium text-xl w-fit px-8 mx-auto"
+          >Ver Todos los Artículos</a
+        >
+      </div>
+    </section>
+
+    <!-- Sección de testimonios -->
+    <section
+      class="py-10 px-4 sm:px-6 md:px-10 lg:px-12 sm:py-14 md:py-20 lg:24"
+    >
+      <div class="flex flex-col gap-3">
+        <h2 class="text-center text-3xl font-bold">
+          Lo que dicen Nuestros Lectores
+        </h2>
+        <p class="text-zinc-600 text-center text-lg">
+          Miles de profesionales confían en nosotros para mantenerse
+          actualizados
+        </p>
+      </div>
+
+      <div class="pt-20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="shadow-xl/10 py-10 px-8 rounded-2xl flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <p class="text-yellow-500">★★★★★</p>
+            <p class="text-sm text-zinc-700">5.0</p>
+          </div>
+          <p class="italic text-zinc-600">
+            La mejor hamburguesa que he probado en años. El servicio es súper
+            rápido y la comida siempre llega caliente. Mi familia y yo somos
+            clientes regulares desde hace 3 años.
+          </p>
+
+          <div class="flex gap-4">
+            <div
+              class="w-12 h-12 bg-gradient-to-r from-violet-600 to-fuchsia-600 flex items-center justify-center text-zinc-100 text-base font-bold rounded-full"
+            >
+              <p>MG</p>
+            </div>
+            <div>
+              <p class="font-bold">Maria Gonzales</p>
+              <p class="text-sm text-zinc-600">Cliente desde 2021</p>
+            </div>
+          </div>
+        </div>
+        <div class="shadow-xl/10 py-10 px-8 rounded-2xl flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <p class="text-yellow-500">★★★★★</p>
+            <p class="text-sm text-zinc-700">5.0</p>
+          </div>
+          <p class="italic text-zinc-600">
+            Excelente calidad y precios súper justos. El pollo crujiente es
+            espectacular y las papas siempre están perfectas. Lo recomiendo 100%
+            a todos mis amigos.
+          </p>
+
+          <div class="flex gap-4">
+            <div
+              class="w-12 h-12 bg-gradient-to-r from-violet-600 to-fuchsia-600 flex items-center justify-center text-zinc-100 text-base font-bold rounded-full"
+            >
+              <p>CR</p>
+            </div>
+            <div>
+              <p class="font-bold">Carlos Rodriguez</p>
+              <p class="text-sm text-zinc-600">Cliente desde 2020</p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="shadow-xl/10 py-10 px-8 rounded-2xl flex flex-col gap-4 sm:col-span-2 lg:col-span-1"
+        >
+          <div class="flex items-center gap-3">
+            <p class="text-yellow-500">★★★★★</p>
+            <p class="text-sm text-zinc-700">5.0</p>
+          </div>
+          <p class="italic text-zinc-600">
+            El delivery es increíble, siempre llegan en el tiempo prometido. La
+            comida está deliciosa y mis hijos están súper contentos. Es nuestro
+            restaurante favorito.
+          </p>
+
+          <div class="flex gap-4">
+            <div
+              class="w-12 h-12 bg-gradient-to-r from-violet-600 to-fuchsia-600 flex items-center justify-center text-zinc-100 text-base font-bold rounded-full"
+            >
+              <p>AM</p>
+            </div>
+            <div>
+              <p class="font-bold">Ana Martinez</p>
+              <p class="text-sm text-zinc-600">Cliente desde 2019</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre Nosotros -->
+    <section
+      class="py-10 px-4 sm:px-6 md:px-10 lg:px-12 sm:py-14 md:py-20 lg:24 overflow-x-hidden flex flex-col lg:grid lg:grid-cols-2 lg:items-center gap-14"
+    >
+      <div
+        class="bg-gradient-to-r h-fit from-violet-600 via-purple-600 to-fuchsia-600 rounded-2xl px-8 py-9 flex flex-col gap-5 relative lg:order-2"
+      >
+        <div
+          class="absolute -top-8 -right-8 w-24 h-24 bg-yellow-400/40 animate-pulse rounded-full"
+        ></div>
+        <div
+          class="absolute -bottom-8 -left-8 w-24 h-24 bg-yellow-400/40 animate-pulse rounded-full"
+        ></div>
+
+        <p class="text-2xl font-bold text-zinc-100">Nuestra Misión</p>
+        <p class="text-zinc-200 text-lg">
+          Democratizar el conocimiento tecnológico y empoderar a las personas
+          para que comprendan y aprovechen las herramientas digitales que están
+          transformando nuestro mundo.
+        </p>
+
+        <div class="flex flex-col gap-3">
+          <div class="flex gap-3 items-center">
+            <div
+              class="w-7 h-7 rounded-full bg-zinc-100/20 flex items-center justify-center"
+            >
+              <p class="text-zinc-100">✓</p>
+            </div>
+            <p class="text-zinc-200">Contenido verificado por expertos</p>
+          </div>
+          <div class="flex gap-3 items-center">
+            <div
+              class="w-7 h-7 rounded-full bg-zinc-100/20 flex items-center justify-center"
+            >
+              <p class="text-zinc-100">✓</p>
+            </div>
+            <p class="text-zinc-200">Actualizaciones diarias</p>
+          </div>
+          <div class="flex gap-3 items-center">
+            <div
+              class="w-7 h-7 rounded-full bg-zinc-100/20 flex items-center justify-center"
+            >
+              <p class="text-zinc-100">✓</p>
+            </div>
+            <p class="text-zinc-200">Análisis profundos y exlusivos</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-3 lg:order-1">
+        <h2 class="text-start text-3xl font-bold">Sobre TechBlog</h2>
+        <p class="text-zinc-600 text-start text-lg mt-3">
+          Somos un equipo apasionado de tecnólogos, desarrolladores, analistas y
+          periodistas especializados que se dedican a explorar y compartir las
+          últimas innovaciones del mundo digital. Nuestro objetivo es hacer que
+          la tecnología compleja sea accesible, comprensible y aplicable para
+          todos.
+        </p>
+        <p class="text-zinc-600 text-start text-lg">
+          Desde inteligencia artificial hasta desarrollo web, desde
+          ciberseguridad hasta las últimas tendencias en startups, cubrimos todo
+          lo que necesitas saber para mantenerte al día en el vertiginoso mundo
+          de la tecnología.
+        </p>
+
+        <!-- Contenedor de las estadísticas -->
+        <div class="grid grid-cols-2 gap-8 mt-12">
+          <div class="flex flex-col gap-1 bg-white shadow-xl py-6 rounded-2xl">
+            <p class="text-violet-600 font-bold text-3xl text-center">1M+</p>
+            <p class="text-zinc-600 font-medium text-base text-center">
+              Lectores Mensuales
+            </p>
+          </div>
+          <div class="flex flex-col gap-1 bg-white shadow-xl py-6 rounded-2xl">
+            <p class="text-violet-600 font-bold text-3xl text-center">500+</p>
+            <p class="text-zinc-600 font-medium text-base text-center">
+              Artículos Publicados
+            </p>
+          </div>
+          <div class="flex flex-col gap-1 bg-white shadow-xl py-6 rounded-2xl">
+            <p class="text-violet-600 font-bold text-3xl text-center">50K+</p>
+            <p class="text-zinc-600 font-medium text-base text-center">
+              Suscriptores
+            </p>
+          </div>
+          <div class="flex flex-col gap-1 bg-white shadow-xl py-6 rounded-2xl">
+            <p class="text-violet-600 font-bold text-3xl text-center">4</p>
+            <p class="text-zinc-600 font-medium text-base text-center">
+              Años Online
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-8">
+          <a
+            href=""
+            class="h-14 bg-gradient-to-r from-violet-600 to-fuchsia-600 rounded-full flex items-center justify-center text-zinc-100 font-medium text-base w-fit px-8"
+            >Conoce a nuestro equipo</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Newsletter -->
+    <section
+      class="py-10 px-4 sm:px-6 md:px-10 lg:px-12 sm:py-14 md:py-20 lg:24 bg-gradient-to-r from-violet-600 via-purple-600 to-fuchsia-600 flex flex-col gap-8"
+    >
+      <div class="flex flex-col gap-3">
+        <h2 class="text-center text-3xl lg:text-4xl font-bold text-zinc-100">
+          Mantente siempre actualizado
+        </h2>
+        <p
+          class="text-zinc-300 text-center w-full max-w-[800px] mx-auto text-lg lg:text-xl"
+        >
+          Recibe los mejores artículos de tecnología, análisis exclusivos y
+          tendencias emergentes directamente en tu bandeja de entrada. Sin spam,
+          solo contenido de calidad premium.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-8 items-center">
+        <form class="flex flex-col gap-3 sm:flex-row">
+          <label for="">
+            <input
+              class="h-14 sm:min-w-[300px] text-zinc-300 px-5 w-full border-3 border-violet-400 rounded-full placeholder:text-zinc-300"
+              type="email"
+              placeholder="tu@email.com"
+            />
+          </label>
+
+          <button
+            type="submit"
+            class="w-full rounded-full h-14 bg-zinc-100 text-violet-600 text-lg font-medium px-8"
+          >
+            Suscribirse Gratis
+          </button>
+        </form>
+
+        <div class="sm:flex items-center gap-8">
+          <div>
+            <p
+              class="text-base text-zinc-100 flex items-center gap-2 font-medium"
+            >
+              <span class="text-xl">📧</span> Newsletter Semanal
+            </p>
+          </div>
+          <div>
+            <p
+              class="text-base text-zinc-100 flex items-center gap-2 font-medium"
+            >
+              <span class="text-xl">🎯</span> Contenido Exclusivo
+            </p>
+          </div>
+          <div>
+            <p
+              class="text-base text-zinc-100 flex items-center gap-2 font-medium"
+            >
+              <span class="text-xl">🚀</span> Acceso Anticipado
+            </p>
+          </div>
+        </div>
+
+        <div>
+          <p class="text-sm text-zinc-300 text-center">
+            Más de 50,000 profesionales ya se han suscrito • Cancela cuando
+            quieras
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-gray-900 px-4 md:px-8 lg:px-10 py-12">
+      <section
+        class="md:grid md:grid-cols-4 md:gap-8 w-full max-w-[900px] mx-auto"
+      >
+        <div class="flex flex-col gap-3">
+          <div class="flex flex-col gap-2">
+            <div class="flex items-center gap-3">
+              <div
+                class="bg-gradient-to-r from-violet-600 to-purple-600 w-10 h-10 flex items-center justify-center rounded-xl"
+              >
+                <p class="text-zinc-100 font-bold">T</p>
+              </div>
+              <div>
+                <p class="text-zinc-100 text-xl font-bold">TechBlog</p>
+                <p class="text-zinc-400 text-sm">Innovación Digital</p>
+              </div>
+            </div>
+            <p class="text-zinc-400 text-base mt-3 md:mt-0">
+              Tu fuente confiable de información tecnológica. Exploramos el
+              futuro, analizamos el presente y compartimos conocimiento que
+              realmente importa para tu carrera y negocio.
+            </p>
+          </div>
+          <div class="flex gap-3 mt-4 md:mt-0">
+            <div
+              class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center"
+            >
+              <p class="text-zinc-100 font-bold text-sm">T</p>
+            </div>
+            <div
+              class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center"
+            >
+              <p class="text-zinc-100 font-bold text-sm">L</p>
+            </div>
+            <div
+              class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center"
+            >
+              <p class="text-zinc-100 font-bold text-sm">G</p>
+            </div>
+            <div
+              class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center"
+            >
+              <p class="text-zinc-100 font-bold text-sm">Y</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="py-5 md:py-0">
+          <p class="text-zinc-100 text-lg font-bold">Categorías</p>
+          <nav class="mt-2 md:mt-0">
+            <ul class="flex flex-col gap-1">
+              <li>
+                <a href="#" class="text-zinc-400">Inteligencia Artificial</a>
+              </li>
+              <li>
+                <a href="#" class="text-zinc-400">Desarrollo Web</a>
+              </li>
+              <li>
+                <a href="#" class="text-zinc-400">Ciberseguridad</a>
+              </li>
+              <li>
+                <a href="#" class="text-zinc-400">Blockchain</a>
+              </li>
+              <li>
+                <a href="#" class="text-zinc-400">Startups</a>
+              </li>
+              <li>
+                <a href="#" class="text-zinc-400">Gadgets & Hardware</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+
+        <div>
+          <p class="text-zinc-100 font-bold text-lg">Recursos</p>
+
+          <div class="flex flex-col gap-1 mt-2 md:mt-0">
+            <p class="text-zinc-400">Guías completas</p>
+            <p class="text-zinc-400">Tutoriales</p>
+            <p class="text-zinc-400">Herramientas</p>
+            <p class="text-zinc-400">Glosario Tech</p>
+            <p class="text-zinc-400">Cursos Gratuitos</p>
+            <p class="text-zinc-400">Webinar</p>
+          </div>
+        </div>
+
+        <div class="py-5 md:py-0">
+          <p class="text-zinc-100 font-bold text-lg">Empresa</p>
+
+          <div class="flex flex-col gap-1 mt-2 md:mt-0 overflow-x-hidden">
+            <p class="text-zinc-400">Sobre Nosotros</p>
+            <p class="text-zinc-400">Nuestro Equipo</p>
+            <p class="text-zinc-400">Carreras</p>
+            <p class="text-zinc-400">Contacto</p>
+            <p class="text-zinc-400">Política de Privacidad</p>
+            <p class="text-zinc-400">Términos de Uso</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="pt-10 pb-2">
+        <p class="text-zinc-400 text-center">
+          © 2025 Robinson W Biktu. Todos los derechos reservados. | Desarrollado
+          con ❤️ para ustedes
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
